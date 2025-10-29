@@ -5,6 +5,9 @@
 *.userosscache
 *.sln.docstates
 
+# Ignore secret/config folders
+onmywayapi/App_Data/
+
 # Build output
 bin/
 obj/
