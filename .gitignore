@@ -1,1 +1,45 @@
-".vs/" 
+# Ignore Visual Studio temporary files, build results, and user-specific files
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build output
+bin/
+obj/
+[Bb]uild/
+[Ll]og/
+[Tt]emp/
+
+# Ignore App_Data (contains DBs, credentials, etc.)
+onmywayapi/App_Data/
+
+# Ignore packages (can be restored)
+packages/
+*.nupkg
+
+# Ignore publish profiles and generated configs
+*.Publish.xml
+*.pubxml
+*.pubxml.user
+
+# Ignore backups and logs
+*.bak
+*.log
+*.tmp
+
+# Ignore secrets and keys
+secrets.json
+*.pfx
+*.key
+*.cer
+*.json
+
+# Ignore Rider / VS Code / JetBrains IDE files
+.idea/
+.vscode/
+
+# Ignore OS junk
+Thumbs.db
+.DS_Store
