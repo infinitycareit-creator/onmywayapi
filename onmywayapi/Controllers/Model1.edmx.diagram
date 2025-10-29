@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="0e4a8f37bd244bd991b77fa8862fddc3" Name="Diagram1">
+        <EntityTypeShape EntityType="ONMYWAYModel.Job" Width="1.5" PointX="3.375" PointY="0.75" />
+        <EntityTypeShape EntityType="ONMYWAYModel.Provider" Width="1.5" PointX="0.75" PointY="3.75" />
+        <EntityTypeShape EntityType="ONMYWAYModel.Testimonial" Width="1.5" PointX="3.375" PointY="4.75" />
+        <EntityTypeShape EntityType="ONMYWAYModel.RecentlyViewed" Width="1.5" PointX="5.375" PointY="0.75" />
+        <EntityTypeShape EntityType="ONMYWAYModel.Area" Width="1.5" PointX="5.375" PointY="4.75" />
+        <EntityTypeShape EntityType="ONMYWAYModel.Service" Width="1.5" PointX="0.75" PointY="0.75" />
+        <EntityTypeShape EntityType="ONMYWAYModel.User" Width="1.5" PointX="0.75" PointY="7.75" />
+        <EntityTypeShape EntityType="ONMYWAYModel.Wallet" Width="1.5" PointX="7.75" PointY="3.75" />
+        <EntityTypeShape EntityType="ONMYWAYModel.Notification" Width="1.5" PointX="5.375" PointY="7.75" />
+        <EntityTypeShape EntityType="ONMYWAYModel.Transacation" Width="1.5" PointX="7.375" PointY="6.75" />
+        <EntityTypeShape EntityType="ONMYWAYModel.DeviceToken" Width="1.5" PointX="9.375" PointY="6.75" />
+        <EntityTypeShape EntityType="ONMYWAYModel.Order" Width="1.5" PointX="7.375" PointY="0.75" />
+        <EntityTypeShape EntityType="ONMYWAYModel.CartItem" Width="1.5" PointX="10.375" PointY="0.75" />
+        <EntityTypeShape EntityType="ONMYWAYModel.serviceorder" Width="1.5" PointX="7.375" PointY="10.75" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

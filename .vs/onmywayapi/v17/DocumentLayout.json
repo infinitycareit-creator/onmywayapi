@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\imibackup\\onmywayapi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B0A74751-2A9D-4732-9811-B9E3C3A27923}|onmywayapi\\onmywayapi.csproj|c:\\imibackup\\onmywayapi\\onmywayapi\\controllers\\serviceordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0A74751-2A9D-4732-9811-B9E3C3A27923}|onmywayapi\\onmywayapi.csproj|solutionrelative:onmywayapi\\controllers\\serviceordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0A74751-2A9D-4732-9811-B9E3C3A27923}|onmywayapi\\onmywayapi.csproj|C:\\imibackup\\onmywayapi\\onmywayapi\\controllers\\servicecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0A74751-2A9D-4732-9811-B9E3C3A27923}|onmywayapi\\onmywayapi.csproj|solutionrelative:onmywayapi\\controllers\\servicecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0A74751-2A9D-4732-9811-B9E3C3A27923}|onmywayapi\\onmywayapi.csproj|C:\\imibackup\\onmywayapi\\onmywayapi\\controllers\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{B0A74751-2A9D-4732-9811-B9E3C3A27923}|onmywayapi\\onmywayapi.csproj|solutionrelative:onmywayapi\\controllers\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0A74751-2A9D-4732-9811-B9E3C3A27923}|onmywayapi\\onmywayapi.csproj|C:\\imibackup\\onmywayapi\\onmywayapi\\controllers\\devicecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0A74751-2A9D-4732-9811-B9E3C3A27923}|onmywayapi\\onmywayapi.csproj|solutionrelative:onmywayapi\\controllers\\devicecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0A74751-2A9D-4732-9811-B9E3C3A27923}|onmywayapi\\onmywayapi.csproj|C:\\imibackup\\onmywayapi\\onmywayapi\\controllers\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0A74751-2A9D-4732-9811-B9E3C3A27923}|onmywayapi\\onmywayapi.csproj|solutionrelative:onmywayapi\\controllers\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0A74751-2A9D-4732-9811-B9E3C3A27923}|onmywayapi\\onmywayapi.csproj|C:\\imibackup\\onmywayapi\\onmywayapi\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{B0A74751-2A9D-4732-9811-B9E3C3A27923}|onmywayapi\\onmywayapi.csproj|solutionrelative:onmywayapi\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\imibackup\\onmywayapi\\onmywayapi\\Web.config",
+              "RelativeDocumentMoniker": "onmywayapi\\Web.config",
+              "ToolTip": "C:\\imibackup\\onmywayapi\\onmywayapi\\Web.config",
+              "RelativeToolTip": "onmywayapi\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAB4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-10-29T11:38:59.505Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DeviceController.cs",
+              "DocumentMoniker": "C:\\imibackup\\onmywayapi\\onmywayapi\\Controllers\\DeviceController.cs",
+              "RelativeDocumentMoniker": "onmywayapi\\Controllers\\DeviceController.cs",
+              "ToolTip": "C:\\imibackup\\onmywayapi\\onmywayapi\\Controllers\\DeviceController.cs",
+              "RelativeToolTip": "onmywayapi\\Controllers\\DeviceController.cs",
+              "ViewState": "AgIAAKoAAAAAAAAAAAAjwMsAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T09:26:00.1Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CartItem.cs",
+              "DocumentMoniker": "C:\\imibackup\\onmywayapi\\onmywayapi\\Controllers\\CartItem.cs",
+              "RelativeDocumentMoniker": "onmywayapi\\Controllers\\CartItem.cs",
+              "ToolTip": "C:\\imibackup\\onmywayapi\\onmywayapi\\Controllers\\CartItem.cs",
+              "RelativeToolTip": "onmywayapi\\Controllers\\CartItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T09:25:59.032Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Model1.edmx [Diagram1]",
+              "DocumentMoniker": "C:\\imibackup\\onmywayapi\\onmywayapi\\Controllers\\Model1.edmx",
+              "RelativeDocumentMoniker": "onmywayapi\\Controllers\\Model1.edmx",
+              "ToolTip": "C:\\imibackup\\onmywayapi\\onmywayapi\\Controllers\\Model1.edmx [Diagram1]",
+              "RelativeToolTip": "onmywayapi\\Controllers\\Model1.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2025-10-29T09:21:43.472Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ServiceController.cs",
+              "DocumentMoniker": "C:\\imibackup\\onmywayapi\\onmywayapi\\Controllers\\ServiceController.cs",
+              "RelativeDocumentMoniker": "onmywayapi\\Controllers\\ServiceController.cs",
+              "ToolTip": "C:\\imibackup\\onmywayapi\\onmywayapi\\Controllers\\ServiceController.cs",
+              "RelativeToolTip": "onmywayapi\\Controllers\\ServiceController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T09:18:24.945Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ServiceorderController.cs",
+              "DocumentMoniker": "C:\\imibackup\\onmywayapi\\onmywayapi\\Controllers\\ServiceorderController.cs",
+              "RelativeDocumentMoniker": "onmywayapi\\Controllers\\ServiceorderController.cs",
+              "ToolTip": "C:\\imibackup\\onmywayapi\\onmywayapi\\Controllers\\ServiceorderController.cs",
+              "RelativeToolTip": "onmywayapi\\Controllers\\ServiceorderController.cs",
+              "ViewState": "AgIAAHkAAAAAAAAAAAAwwI0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T09:03:27.999Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
